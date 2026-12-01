@@ -1,0 +1,2 @@
+Scheda di Ram Rod: carica TUTTI questi file nella cartella principale del repository (GitHub Pages attivo), senza rinominarli.
+Per aggiornare: carica di nuovo tutti i file, sostituiscono quelli vecchi.

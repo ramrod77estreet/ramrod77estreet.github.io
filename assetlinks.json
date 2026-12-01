@@ -1,0 +1,26 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.ramrod77estreet.RamRod.twa",
+      "sha256_cert_fingerprints": [
+        "D6:E2:73:BD:6C:20:6D:39:23:9A:33:FA:3B:2F:A4:78:F9:74:21:80:4F:13:64:AA:FB:C0:96:C3:8F:FD:7D:BC"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.ramrod77estreet.twa",
+      "sha256_cert_fingerprints": [
+        "85:44:80:D3:08:B8:CB:18:00:15:9D:05:E5:91:3A:EF:B1:51:E4:F5:E3:A9:A9:9F:38:93:FB:87:96:B1:44:63"
+      ]
+    }
+  }
+]
